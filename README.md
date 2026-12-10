@@ -2,7 +2,7 @@
 
 A simple gym workout tracker that runs in your phone's browser and installs to your home screen like an app. It works offline and keeps all your data on your own phone.
 
-**Open the app:** https://gayan-kangaraarachchi.github.io/liftlog/
+**Open the app:** https://gayankan.github.io/liftlog
 
 ---
 
